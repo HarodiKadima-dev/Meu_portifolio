@@ -1649,3 +1649,9 @@ main,
     height: 43px;
   }
 }
+
+.reveal {
+    opacity: 1 !important;
+    visibility: visible !important;
+    transform: none !important;
+}
