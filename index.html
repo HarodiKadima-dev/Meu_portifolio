@@ -1,513 +1,724 @@
 
 <!DOCTYPE html>
-<html lang="pt">
+<html lang="pt-AO">
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="theme-color" content="#050505">
-  <meta name="description" content="Pedro José Miguel — Desenvolvedor de Software, Redes e Cibersegurança.">
-  <title>Pedro José Miguel | Software · Redes · Cibersegurança</title>
 
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <meta
+    name="description"
+    content="Portefólio de Harodi Kadima — Desenvolvedor Full Stack, TI, Redes e Segurança."
+  >
+
+  <meta name="author" content="Harodi Kadima">
+  <meta name="theme-color" content="#080a0b">
+
+  <title>Harodi Kadima | Desenvolvimento, TI e Segurança</title>
+
   <link rel="stylesheet" href="style.css">
-  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+  <script src="script.js" defer></script>
 </head>
 
 <body>
-  <div class="scroll-progress"></div>
 
-  <header class="site-header">
-    <nav class="nav shell">
-      <a class="identity" href="#inicio">
-        <span class="monogram">PJM</span>
-        <span>
-          <strong>Pedro José Miguel</strong>
-          <small>Software · Redes · Cibersegurança</small>
-        </span>
+  <!-- Barra de progresso -->
+  <div class="scroll-progress" aria-hidden="true"></div>
+
+  <!-- Cabeçalho -->
+  <header class="header" id="inicio">
+
+    <nav class="navbar container" aria-label="Navegação principal">
+
+      <a href="#inicio" class="logo" aria-label="Página inicial">
+        <span class="logo-mark">HK</span>
+        <span class="logo-name">HARODI<span>.</span></span>
       </a>
 
-      <button class="menu-toggle" aria-label="Abrir menu" aria-expanded="false">
-        <i class="fa-solid fa-bars"></i>
+      <button
+        class="menu-toggle"
+        type="button"
+        aria-label="Abrir menu"
+        aria-expanded="false"
+        aria-controls="nav-menu"
+      >
+        <span></span>
+        <span></span>
+        <span></span>
       </button>
 
-      <div class="nav-menu">
-        <a class="nav-link" href="#inicio">Início</a>
-        <a class="nav-link" href="#sobre">Sobre</a>
-        <a class="nav-link" href="#projetos">Projetos</a>
-        <a class="nav-link" href="#competencias">Habilidades</a>
-        <a class="nav-link" href="#feedback">Feedback</a>
-        <a class="nav-link" href="#contacto">Contacto</a>
+      <div class="nav-menu" id="nav-menu">
+
+        <a href="#inicio" class="nav-link active">Início</a>
+        <a href="#sobre" class="nav-link">Sobre</a>
+        <a href="#competencias" class="nav-link">Competências</a>
+        <a href="#projetos" class="nav-link">Projetos</a>
+        <a href="#experiencia" class="nav-link">Experiência</a>
+        <a href="#formacao" class="nav-link">Formação</a>
+        <a href="#contacto" class="nav-link">Contacto</a>
+
+        <button
+          class="theme-toggle"
+          id="theme-toggle"
+          type="button"
+          aria-label="Mudar para modo claro"
+          title="Mudar tema"
+        >
+          ☼
+        </button>
+
       </div>
 
-      <button id="theme-toggle" aria-label="Mudar tema">☼</button>
     </nav>
+
   </header>
 
   <main>
-    <section class="hero shell" id="inicio">
-      <div class="hero-content reveal">
-        <span class="section-label">TECNOLOGIA · DESENVOLVIMENTO · SEGURANÇA</span>
-        <p>Olá, sou o Pedro.</p>
-        <h1>Pedro José <em>Miguel</em></h1>
 
-        <h2 class="hero-role">
-          Desenvolvedor de Software | Redes | Cibersegurança
-        </h2>
+    <!-- HERO -->
+    <section class="hero section" aria-labelledby="hero-title">
 
-        <p class="hero-description">
-          Desenvolvo soluções de software e aprofundo conhecimentos
-          em redes e cibersegurança para construir sistemas tecnológicos
-          funcionais, fiáveis e seguros. Acredito que a tecnologia deve
-          resolver problemas reais e criar valor.
-        </p>
+      <div class="container hero-container">
 
-        <div class="hero-tags">
-          <span>Desenvolvimento de Software</span>
-          <span>CCNA 1 e 2</span>
-          <span>Cibersegurança Cisco</span>
-        </div>
+        <div class="hero-content reveal">
 
-        <div class="hero-actions">
-          <a class="button button-primary" href="#projetos">
-            Ver projetos <i class="fa-solid fa-arrow-right"></i>
-          </a>
-          <a class="button button-secondary" href="#contacto">Contactar</a>
-        </div>
+          <span class="availability">
+            <span class="status-dot"></span>
+            Desenvolvimento • Tecnologia • Segurança
+          </span>
 
-        <div class="hero-stats">
-          <div>
-            <strong>2024</strong>
-            <span>Início do percurso profissional</span>
-          </div>
-          <div>
-            <strong>+2 anos</strong>
-            <span>Experiência prática em desenvolvimento</span>
-          </div>
-          <div>
-            <strong>+12</strong>
-            <span>Projetos desenvolvidos</span>
-          </div>
-        </div>
-      </div>
+          <p class="hero-greeting">Olá, sou</p>
 
-      <div class="hero-visual reveal delay-1">
-        <div class="orbit orbit-one"></div>
-        <div class="orbit orbit-two"></div>
-        <div class="portrait-frame">
-          <img src="pedro.png" alt="Pedro José Miguel">
-        </div>
-        <div class="portrait-note">
-          Ideias bem pensadas. Soluções com propósito.
-        </div>
-        <span class="hero-location">
-          <i class="fa-solid fa-location-dot"></i>
-          Luanda, Angola
-        </span>
-      </div>
-    </section>
+          <h1 id="hero-title">
+            Harodi <span>Kadima</span>
+          </h1>
 
-    <section class="about section shell" id="sobre">
-      <div class="section-label"><span>01</span> SOBRE MIM</div>
+          <h2 class="hero-role">
+            Desenvolvedor Full Stack
+            <span> | </span>
+            TI, Redes e Segurança
+          </h2>
 
-      <div class="about-grid">
-        <div class="reveal">
-          <h2>Mais do que desenvolver, quero <em>resolver problemas.</em></h2>
-        </div>
-
-        <div class="about-body reveal delay-1">
-          <p>
-            Sou um profissional de tecnologia com experiência prática
-            no desenvolvimento de soluções de software desde 2024.
-            Ao longo deste percurso, trabalhei na criação de aplicações
-            web, interfaces responsivas, APIs e integração com bases
-            de dados relacionais.
+          <p class="hero-description">
+            Desenvolvo aplicações web, construo soluções digitais
+            e trabalho com tecnologias de infraestrutura e redes.
+            O meu foco é transformar necessidades reais em soluções
+            funcionais, organizadas e preparadas para evoluir.
           </p>
 
+          <div class="hero-actions">
+
+            <a href="#projetos" class="btn btn-primary">
+              Explorar projetos
+            </a>
+
+            <a href="#contacto" class="btn btn-secondary">
+              Entrar em contacto
+            </a>
+
+          </div>
+
+          <div class="hero-socials">
+
+            <a
+              href="https://github.com/HarodiKadima-dev"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              GitHub
+            </a>
+
+            <a
+              href="https://www.linkedin.com/in/harodi-kadima-59aba6423"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              LinkedIn
+            </a>
+
+            <a
+              href="https://tiktok.com/@kadimaharodi"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              TikTok
+            </a>
+
+          </div>
+
+        </div>
+
+        <div class="hero-visual reveal">
+
+          <div class="hero-card">
+
+            <div class="hero-card-header">
+              <span class="terminal-dot"></span>
+              <span class="terminal-dot"></span>
+              <span class="terminal-dot"></span>
+              <span class="terminal-title">developer.profile</span>
+            </div>
+
+            <div class="hero-card-content">
+
+              <p class="code-comment">// Perfil profissional</p>
+
+              <p>
+                <span class="code-key">const</span>
+                developer = {
+              </p>
+
+              <p class="code-indent">
+                nome: <span class="code-string">"Harodi Kadima"</span>,
+              </p>
+
+              <p class="code-indent">
+                área: <span class="code-string">"Full Stack"</span>,
+              </p>
+
+              <p class="code-indent">
+                interesses: [
+              </p>
+
+              <p class="code-indent-2">
+                <span class="code-string">"Desenvolvimento"</span>,
+              </p>
+
+              <p class="code-indent-2">
+                <span class="code-string">"Redes"</span>,
+              </p>
+
+              <p class="code-indent-2">
+                <span class="code-string">"Cibersegurança"</span>
+              </p>
+
+              <p class="code-indent">],</p>
+
+              <p class="code-indent">
+                objetivo: <span class="code-string">"Criar soluções"</span>
+              </p>
+
+              <p>};</p>
+
+              <div class="terminal-status">
+                <span class="status-dot"></span>
+                Sempre a construir.
+              </div>
+
+            </div>
+
+          </div>
+
+        </div>
+
+      </div>
+
+    </section>
+
+    <!-- SOBRE -->
+    <section class="about section" id="sobre">
+
+      <div class="container">
+
+        <div class="section-heading reveal">
+          <span class="section-label">01 / SOBRE</span>
+          <h2>Mais do que escrever código.</h2>
           <p>
-            O meu percurso também inclui formação em redes através
-            dos cursos CCNA 1 e CCNA 2, que me permitiram aprofundar
-            conhecimentos sobre infraestruturas, equipamentos,
-            protocolos e comunicação entre sistemas.
-          </p>
-
-          <p>
-            Actualmente, continuo a desenvolver competências em
-            cibersegurança através do Cisco Junior Cybersecurity
-            Analyst Career Path, com foco na defesa de redes,
-            segurança de endpoints e controlo de acesso.
-          </p>
-
-          <p>
-            A minha visão profissional é evoluir na integração
-            entre desenvolvimento, redes e segurança, seguindo
-            uma direcção de carreira orientada para DevSecOps.
-          </p>
-        </div>
-      </div>
-
-      <div class="focus-strip reveal">
-        <div>
-          <i class="fa-solid fa-code"></i>
-          <span><strong>Software</strong><small>Construção de aplicações</small></span>
-        </div>
-        <div>
-          <i class="fa-solid fa-network-wired"></i>
-          <span><strong>Redes</strong><small>Formação CCNA 1 e 2</small></span>
-        </div>
-        <div>
-          <i class="fa-solid fa-shield-halved"></i>
-          <span><strong>Cibersegurança</strong><small>Formação em andamento</small></span>
-        </div>
-      </div>
-    </section>
-
-    <section class="skills section shell" id="competencias">
-      <div class="section-label"><span>02</span> COMPETÊNCIAS</div>
-
-      <div class="section-heading reveal">
-        <h2>Conhecimento que se transforma em <em>soluções.</em></h2>
-        <p class="section-lead">
-          Um percurso que combina desenvolvimento de software,
-          infraestruturas de redes e fundamentos de segurança.
-        </p>
-      </div>
-
-      <div class="tool-grid reveal">
-        <div class="tool-card"><i class="fa-brands fa-html5"></i><span>HTML5</span></div>
-        <div class="tool-card"><i class="fa-brands fa-css3-alt"></i><span>CSS3</span></div>
-        <div class="tool-card"><i class="fa-brands fa-js"></i><span>JavaScript</span></div>
-        <div class="tool-card"><i class="fa-brands fa-react"></i><span>React</span></div>
-        <div class="tool-card"><i class="fa-brands fa-node-js"></i><span>Node.js</span></div>
-        <div class="tool-card"><i class="fa-solid fa-server"></i><span>Express</span></div>
-        <div class="tool-card"><i class="fa-solid fa-layer-group"></i><span>Next.js</span></div>
-        <div class="tool-card"><i class="fa-solid fa-database"></i><span>PostgreSQL</span></div>
-        <div class="tool-card"><i class="fa-solid fa-database"></i><span>MySQL</span></div>
-        <div class="tool-card"><i class="fa-solid fa-database"></i><span>SQLite</span></div>
-        <div class="tool-card"><i class="fa-brands fa-git-alt"></i><span>Git</span></div>
-        <div class="tool-card"><i class="fa-brands fa-github"></i><span>GitHub</span></div>
-        <div class="tool-card"><i class="fa-brands fa-linux"></i><span>Linux</span></div>
-        <div class="tool-card"><i class="fa-solid fa-terminal"></i><span>Termux</span></div>
-      </div>
-
-      <div class="ccna-panel reveal">
-        <div class="ccna-heading">
-          <i class="fa-solid fa-network-wired"></i>
-          <div>
-            <span>FORMAÇÃO EM REDES</span>
-            <h3>CCNA 1 e CCNA 2</h3>
-            <p>Formações concluídas · Cisco Networking Academy</p>
-          </div>
-        </div>
-
-        <div class="ccna-content">
-          <div>
-            <h4>CCNA 1 — Introduction to Networks</h4>
-            <ul>
-              <li>Fundamentos e arquitecturas de redes</li>
-              <li>Modelos OSI e TCP/IP</li>
-              <li>Dispositivos e meios de comunicação</li>
-              <li>Ethernet e funcionamento de switches</li>
-              <li>Endereçamento IPv4 e IPv6</li>
-              <li>Subnetting e configuração básica</li>
-              <li>Protocolos e diagnóstico de conectividade</li>
-            </ul>
-          </div>
-
-          <div>
-            <h4>CCNA 2 — Switching, Routing and Wireless Essentials</h4>
-            <ul>
-              <li>Configuração de VLANs</li>
-              <li>Trunking e comunicação entre VLANs</li>
-              <li>Routing e encaminhamento de pacotes</li>
-              <li>Redundância e protocolos de switching</li>
-              <li>Conceitos de redes wireless</li>
-              <li>Listas de controlo de acesso (ACLs)</li>
-              <li>Configuração e resolução de problemas</li>
-            </ul>
-          </div>
-        </div>
-      </div>
-
-      <div class="ccna-panel reveal">
-        <div class="ccna-heading">
-          <i class="fa-solid fa-shield-halved"></i>
-          <div>
-            <span>FORMAÇÃO EM ANDAMENTO</span>
-            <h3>Cisco Junior Cybersecurity Analyst</h3>
-            <p>Cisco Networking Academy</p>
-          </div>
-        </div>
-        <div class="ccna-content">
-          <ul>
-            <li>Fundamentos de cibersegurança</li>
-            <li>Ameaças, vulnerabilidades e riscos</li>
-            <li>Segurança de endpoints</li>
-            <li>Defesa de redes</li>
-            <li>Controlo de acesso e ACLs</li>
-            <li>Fundamentos de firewalls</li>
-            <li>Identificação e análise de actividades suspeitas</li>
-          </ul>
-        </div>
-      </div>
-    </section>
-
-    <section class="projects section shell" id="projetos">
-      <div class="section-label"><span>03</span> PROJECTOS</div>
-
-      <div class="section-heading reveal">
-        <h2>Ideias transformadas em <em>trabalho real.</em></h2>
-        <p class="section-lead">
-          Alguns dos projectos que desenvolvi, explorando diferentes
-          necessidades, tecnologias e experiências digitais.
-        </p>
-      </div>
-
-      <div class="projects-grid">
-        <article class="project-card reveal">
-          <div class="project-image">
-            <img src="kadima-beauty.png" alt="Kadima Beauty">
-          </div>
-          <div class="project-info">
-            <span class="project-category">E-COMMERCE</span>
-            <h3>Kadima Beauty</h3>
-            <p>
-              Loja online de cosméticos com catálogo de produtos,
-              filtros por categorias, carrinho de compras e
-              funcionalidades de administração.
-            </p>
-            <div class="project-tech">
-              <span>JavaScript</span><span>Node.js</span>
-              <span>Express</span><span>PostgreSQL</span>
-            </div>
-            <a href="https://kadimabeauty.vercel.app" target="_blank" rel="noopener">
-              Ver projecto <i class="fa-solid fa-arrow-up-right-from-square"></i>
-            </a>
-          </div>
-        </article>
-
-        <article class="project-card reveal delay-1">
-          <div class="project-image">
-            <img src="so-sabores.png" alt="Sô Sabores">
-          </div>
-          <div class="project-info">
-            <span class="project-category">LANDING PAGE</span>
-            <h3>Sô Sabores</h3>
-            <p>
-              Página digital para um negócio de hambúrgueres,
-              apresentando a identidade do estabelecimento e
-              facilitando o acesso dos clientes à informação.
-            </p>
-            <div class="project-tech">
-              <span>HTML</span><span>CSS</span><span>JavaScript</span>
-            </div>
-            <a href="https://sosabores.netlify.app/" target="_blank" rel="noopener">
-              Ver projecto <i class="fa-solid fa-arrow-up-right-from-square"></i>
-            </a>
-          </div>
-        </article>
-
-        <article class="project-card reveal">
-          <div class="project-image">
-            <img src="omuenho.png" alt="Omuenho">
-          </div>
-          <div class="project-info">
-            <span class="project-category">PRESENÇA DIGITAL</span>
-            <h3>Omuenho</h3>
-            <p>
-              Landing page orientada para o sector agrícola,
-              com apresentação de informação e serviços
-              através de uma experiência digital responsiva.
-            </p>
-            <div class="project-tech">
-              <span>HTML</span><span>CSS</span><span>JavaScript</span>
-            </div>
-            <a href="https://omuenho.netlify.app/" target="_blank" rel="noopener">
-              Ver projecto <i class="fa-solid fa-arrow-up-right-from-square"></i>
-            </a>
-          </div>
-        </article>
-
-        <article class="project-card reveal delay-1">
-          <div class="project-image">
-            <img src="kadima-services.png" alt="Kadima Services">
-          </div>
-          <div class="project-info">
-            <span class="project-category">PLATAFORMA DIGITAL</span>
-            <h3>Kadima Services</h3>
-            <p>
-              Projecto de experiência digital para apresentação
-              de serviços e exploração de funcionalidades
-              de uma plataforma online.
-            </p>
-            <div class="project-tech">
-              <span>HTML</span><span>CSS</span><span>JavaScript</span>
-            </div>
-            <a href="https://kadima-services.netlify.app/" target="_blank" rel="noopener">
-              Ver projecto <i class="fa-solid fa-arrow-up-right-from-square"></i>
-            </a>
-          </div>
-        </article>
-
-        <article class="project-card reveal">
-          <div class="project-image">
-            <img src="menu-africel.png" alt="Menu Africel">
-          </div>
-          <div class="project-info">
-            <span class="project-category">MENU DIGITAL</span>
-            <h3>Menu Africel</h3>
-            <p>
-              Interface digital desenvolvida para apresentar
-              um menu de forma organizada, simples e acessível
-              aos utilizadores.
-            </p>
-            <div class="project-tech">
-              <span>HTML</span><span>CSS</span><span>JavaScript</span>
-            </div>
-            <a href="https://menu-africel.netlify.app/" target="_blank" rel="noopener">
-              Ver projecto <i class="fa-solid fa-arrow-up-right-from-square"></i>
-            </a>
-          </div>
-        </article>
-      </div>
-    </section>
-
-    <section class="section shell" id="experiencia">
-      <div class="section-label"><span>04</span> PERCURSO PROFISSIONAL</div>
-
-      <div class="section-heading reveal">
-        <h2>Aprender, construir e <em>evoluir.</em></h2>
-      </div>
-
-      <div class="about-body reveal">
-        <h3>Desenvolvimento de Software</h3>
-        <p>
-          Experiência prática como freelancer desde 2024,
-          desenvolvendo aplicações web, interfaces, sistemas
-          de gestão, integrações com APIs e bases de dados.
-        </p>
-
-        <h3>Suporte Informático</h3>
-        <p>
-          Estágio no Complexo Escolar Betânia, entre Maio e Junho
-          de 2026, com contacto com resolução de problemas
-          informáticos, instalação e configuração de software,
-          manutenção básica e apoio aos utilizadores.
-        </p>
-      </div>
-
-      <div class="ccna-panel reveal">
-        <div class="ccna-heading">
-          <i class="fa-solid fa-bullseye"></i>
-          <div>
-            <span>VISÃO PROFISSIONAL</span>
-            <h3>Construir sistemas. Pensar na segurança.</h3>
-          </div>
-        </div>
-        <p>
-          Quero desenvolver aplicações e infraestruturas,
-          compreendendo como funcionam e garantindo que sejam
-          protegidas contra ataques e vulnerabilidades.
-          O meu objectivo de longo prazo é crescer na área
-          de DevSecOps, integrando desenvolvimento, operações
-          e segurança ao longo do ciclo de vida das soluções.
-        </p>
-      </div>
-
-      <div class="ccna-panel reveal">
-        <div class="ccna-heading">
-          <i class="fa-solid fa-lightbulb"></i>
-          <div>
-            <span>POR QUE APOSTAR NO MEU PERFIL?</span>
-            <h3>Conhecimento multidisciplinar e vontade de construir.</h3>
-          </div>
-        </div>
-        <ul>
-          <li>Experiência prática no desenvolvimento de projectos reais.</li>
-          <li>Conhecimentos de frontend, backend e bases de dados.</li>
-          <li>Formação concluída em redes CCNA 1 e CCNA 2.</li>
-          <li>Aprendizagem contínua em cibersegurança.</li>
-          <li>Interesse em resolver problemas e criar soluções fiáveis.</li>
-        </ul>
-      </div>
-    </section>
-
-    <section class="feedback section shell" id="feedback">
-      <div class="section-label"><span>05</span> FEEDBACK</div>
-
-      <div class="section-heading reveal">
-        <h2>A tua opinião ajuda-me a <em>melhorar.</em></h2>
-        <p class="section-lead">
-          Visitaste algum projecto? Partilha a tua experiência,
-          sugestão ou observação.
-        </p>
-      </div>
-
-      <div class="feedback-content">
-        <form class="feedback-form reveal delay-1" id="feedback-form">
-          <label for="visitor-name">O teu nome <small>opcional</small></label>
-          <input id="visitor-name" name="name" placeholder="Como te chamas?">
-
-          <label for="project-select">Projeto visitado</label>
-          <select id="project-select" required>
-            <option value="" selected disabled>Seleciona um projeto</option>
-            <option>Kadima Beauty</option>
-            <option>Sô Sabores</option>
-            <option>Omuenho</option>
-            <option>Kadima Services</option>
-            <option>Menu Africel</option>
-            <option>Portfólio</option>
-            <option>Outro</option>
-          </select>
-
-          <label for="feedback-message">A tua opinião</label>
-          <textarea id="feedback-message" rows="4" required placeholder="O que funcionou bem? O que melhorarias?"></textarea>
-
-          <button class="button button-primary" type="submit">
-            Enviar feedback pelo WhatsApp
-            <i class="fa-solid fa-paper-plane"></i>
-          </button>
-        </form>
-      </div>
-    </section>
-
-    <section class="contact section shell" id="contacto">
-      <div class="contact-card reveal">
-        <div>
-          <div class="section-label"><span>06</span> CONTACTO</div>
-          <h2>Vamos construir algo <em>útil?</em></h2>
-          <p>
-            Estou aberto a oportunidades profissionais, estágios,
-            colaboração em projectos tecnológicos e desafios
-            que me permitam contribuir, aprender e evoluir.
+            Tecnologia com propósito, pensamento técnico
+            e foco na resolução de problemas.
           </p>
         </div>
 
-        <div class="contact-links">
-          <a class="button button-primary" href="https://wa.me/244951090896?text=Ol%C3%A1%20Pedro%2C%20visitei%20o%20teu%20portf%C3%B3lio%20e%20gostaria%20de%20conversar%20sobre%20uma%20solu%C3%A7%C3%A3o%20web." target="_blank" rel="noopener">
-            <i class="fa-brands fa-whatsapp"></i> Falar no WhatsApp
-          </a>
+        <div class="about-grid">
 
-          <a href="mailto:kadimaharodi@gmail.com">
-            <i class="fa-solid fa-envelope"></i> kadimaharodi@gmail.com
-          </a>
+          <div class="about-content reveal">
 
-          <a href="https://github.com/HarodiKadima-dev" target="_blank" rel="noopener">
-            <i class="fa-brands fa-github"></i> GitHub · HarodiKadima-dev
-          </a>
+            <h3>Quem sou e como trabalho</h3>
 
-          <span><i class="fa-solid fa-location-dot"></i> Luanda, Angola</span>
+            <p>
+              Sou desenvolvedor de software com experiência prática
+              em desenvolvimento web, criação de aplicações e
+              implementação de soluções digitais.
+            </p>
+
+            <p>
+              Ao longo dos meus projetos, trabalhei com interfaces,
+              integração de APIs, operações CRUD, bases de dados
+              relacionais e funcionalidades orientadas às necessidades
+              dos utilizadores.
+            </p>
+
+            <p>
+              Também tenho formação em redes de computadores,
+              suporte informático e fundamentos de cibersegurança.
+              Procuro compreender não apenas como uma aplicação
+              funciona, mas também como a infraestrutura que a
+              suporta pode ser organizada e protegida.
+            </p>
+
+            <p>
+              Valorizo código sustentável, organização, fiabilidade,
+              aprendizagem contínua e soluções que tenham utilidade
+              no mundo real.
+            </p>
+
+          </div>
+
+          <div class="about-details reveal">
+
+            <div class="detail-card">
+              <span class="detail-number">01</span>
+              <h3>Desenvolvimento</h3>
+              <p>Aplicações web, APIs e sistemas digitais.</p>
+            </div>
+
+            <div class="detail-card">
+              <span class="detail-number">02</span>
+              <h3>Infraestrutura</h3>
+              <p>Redes, configuração e suporte informático.</p>
+            </div>
+
+            <div class="detail-card">
+              <span class="detail-number">03</span>
+              <h3>Segurança</h3>
+              <p>Fundamentos de cibersegurança e defesa de redes.</p>
+            </div>
+
+          </div>
+
         </div>
-      </div>
-    </section>
-  </main>
 
-  <footer class="footer">
-    <div class="shell footer-main">
-      <a class="identity footer-identity" href="#inicio">
-        <span class="monogram">PJM</span>
-        <span>
-          <strong>Pedro José Miguel</strong>
-          <small>Software · Redes · Cibersegurança</small>
-  
+      </div>
+
+    </section>
+
+    <!-- COMPETÊNCIAS -->
+    <section class="skills section" id="competencias">
+
+      <div class="container">
+
+        <div class="section-heading reveal">
+          <span class="section-label">02 / COMPETÊNCIAS</span>
+          <h2>Ferramentas e conhecimentos.</h2>
+          <p>
+            Tecnologias e fundamentos que utilizo
+            na construção e manutenção de soluções.
+          </p>
+        </div>
+
+        <div class="skills-grid">
+
+          <article class="skill-card reveal">
+            <h3>Frontend</h3>
+            <p>Construção de interfaces e experiências web.</p>
+
+            <div class="skill-tags">
+              <span>HTML5</span>
+              <span>CSS3</span>
+              <span>JavaScript</span>
+              <span>React</span>
+              <span>Next.js</span>
+              <span>TypeScript</span>
+            </div>
+          </article>
+
+          <article class="skill-card reveal">
+            <h3>Backend</h3>
+            <p>Desenvolvimento de lógica, serviços e APIs.</p>
+
+            <div class="skill-tags">
+              <span>Node.js</span>
+              <span>Express.js</span>
+              <span>REST APIs</span>
+              <span>CRUD</span>
+            </div>
+          </article>
+
+          <article class="skill-card reveal">
+            <h3>Bases de dados</h3>
+            <p>Modelação, armazenamento e gestão de dados.</p>
+
+            <div class="skill-tags">
+              <span>PostgreSQL</span>
+              <span>MySQL</span>
+              <span>SQLite</span>
+              <span>SQL</span>
+            </div>
+          </article>
+
+          <article class="skill-card reveal">
+            <h3>Redes e infraestrutura</h3>
+            <p>Fundamentos de comunicação e administração de redes.</p>
+
+            <div class="skill-tags">
+              <span>TCP/IP</span>
+              <span>VLANs</span>
+              <span>Routing</span>
+              <span>Switching</span>
+              <span>ACLs</span>
+              <span>Packet Tracer</span>
+            </div>
+          </article>
+
+          <article class="skill-card reveal">
+            <h3>Cibersegurança</h3>
+            <p>Fundamentos de proteção e defesa de sistemas.</p>
+
+            <div class="skill-tags">
+              <span>Network Defense</span>
+              <span>Endpoint Security</span>
+              <span>Firewalls</span>
+              <span>Access Control</span>
+              <span>Security Fundamentals</span>
+            </div>
+          </article>
+
+          <article class="skill-card reveal">
+            <h3>Ferramentas e ambiente</h3>
+            <p>Ferramentas de desenvolvimento e trabalho técnico.</p>
+
+            <div class="skill-tags">
+              <span>Git</span>
+              <span>GitHub</span>
+              <span>Linux</span>
+              <span>VS Code</span>
+              <span>Postman</span>
+              <span>Netlify</span>
+              <span>Vercel</span>
+            </div>
+          </article>
+
+        </div>
+
+      </div>
+
+    </section>
+
+    <!-- PROJETOS -->
+    <section class="projects section" id="projetos">
+
+      <div class="container">
+
+        <div class="section-heading reveal">
+          <span class="section-label">03 / PORTFÓLIO</span>
+          <h2>Projetos desenvolvidos.</h2>
+          <p>
+            Aplicações e soluções digitais construídas
+            para responder a diferentes necessidades.
+          </p>
+        </div>
+
+        <div class="projects-grid">
+
+          <!-- Projeto 1 -->
+          <article class="project-card reveal">
+
+            <div class="project-image project-beauty">
+              <span class="project-category">E-commerce</span>
+              <span class="project-index">01</span>
+            </div>
+
+            <div class="project-content">
+
+              <h3>Kadima Beauty</h3>
+
+              <p>
+                Plataforma de comércio eletrónico para catálogo
+                de produtos, carrinho de compras e encaminhamento
+                de encomendas pelo WhatsApp.
+              </p>
+
+              <div class="project-tags">
+                <span>React</span>
+                <span>Node.js</span>
+                <span>Express</span>
+                <span>PostgreSQL</span>
+              </div>
+
+              <div class="project-links">
+                <a
+                  href="https://kadimabeauty.vercel.app"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                >
+                  Visitar projeto ↗
+                </a>
+              </div>
+
+            </div>
+
+          </article>
+
+          <!-- Projeto 2 -->
+          <article class="project-card reveal">
+
+            <div class="project-image project-sabores">
+              <span class="project-category">Website comercial</span>
+              <span class="project-index">02</span>
+            </div>
+
+            <div class="project-content">
+
+              <h3>Sô Sabores</h3>
+
+              <p>
+                Website para negócio de alimentação, com apresentação
+                da marca e uma interface digital orientada à divulgação
+                dos seus produtos.
+              </p>
+
+              <div class="project-tags">
+                <span>HTML</span>
+                <span>CSS</span>
+                <span>JavaScript</span>
+              </div>
+
+              <div class="project-links">
+                <a
+                  href="https://sosabores.netlify.app/"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                >
+                  Visitar projeto ↗
+                </a>
+              </div>
+
+            </div>
+
+          </article>
+
+          <!-- Projeto 3 -->
+          <article class="project-card reveal">
+
+            <div class="project-image project-services">
+              <span class="project-category">Catálogo digital</span>
+              <span class="project-index">03</span>
+            </div>
+
+            <div class="project-content">
+
+              <h3>Kadima Services</h3>
+
+              <p>
+                Plataforma de apresentação e divulgação de produtos
+                e serviços digitais, organizada para facilitar
+                a consulta dos utilizadores.
+              </p>
+
+              <div class="project-tags">
+                <span>HTML</span>
+                <span>CSS</span>
+                <span>JavaScript</span>
+              </div>
+
+              <div class="project-links">
+                <a
+                  href="https://kadima-services.netlify.app/"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                >
+                  Visitar projeto ↗
+                </a>
+              </div>
+
+            </div>
+
+          </article>
+
+          <!-- Projeto 4 -->
+          <article class="project-card reveal">
+
+            <div class="project-image project-omuenho">
+              <span class="project-category">Website institucional</span>
+              <span class="project-index">04</span>
+            </div>
+
+            <div class="project-content">
+
+              <h3>Omuenho</h3>
+
+              <p>
+                Website direcionado ao setor agrícola,
+                com uma presença digital para apresentação
+                de informação e serviços.
+              </p>
+
+              <div class="project-tags">
+                <span>HTML</span>
+                <span>CSS</span>
+                <span>JavaScript</span>
+              </div>
+
+              <div class="project-links">
+                <a
+                  href="https://omuenho.netlify.app/"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                >
+                  Visitar projeto ↗
+                </a>
+              </div>
+
+            </div>
+
+          </article>
+
+          <!-- Projeto 5 -->
+          <article class="project-card reveal">
+
+            <div class="project-image project-africell">
+              <span class="project-category">Interface digital</span>
+              <span class="project-index">05</span>
+            </div>
+
+            <div class="project-content">
+
+              <h3>Menu Africell</h3>
+
+              <p>
+                Interface digital de menu para apresentação
+                organizada de opções e serviços associados
+                ao contexto de telecomunicações.
+              </p>
+
+              <div class="project-tags">
+                <span>HTML</span>
+                <span>CSS</span>
+                <span>JavaScript</span>
+              </div>
+
+              <div class="project-links">
+                <a
+                  href="https://menu-africel.netlify.app/"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                >
+                  Visitar projeto ↗
+                </a>
+              </div>
+
+            </div>
+
+          </article>
+
+          <!-- Projeto 6 -->
+          <article class="project-card reveal">
+
+            <div class="project-image project-school">
+              <span class="project-category">Sistema de gestão</span>
+              <span class="project-index">06</span>
+            </div>
+
+            <div class="project-content">
+
+              <h3>Sistema de Gestão Escolar</h3>
+
+              <p>
+                Sistema para gestão de estudantes, matrículas
+                e classificações, com foco na organização
+                da informação escolar.
+              </p>
+
+              <div class="project-tags">
+                <span>JavaScript</span>
+                <span>Frontend</span>
+                <span>Base de dados</span>
+              </div>
+
+              <div class="project-links">
+                <span class="project-status">
+                  Projeto desenvolvido
+                </span>
+              </div>
+
+            </div>
+
+          </article>
+
+        </div>
+
+      </div>
+
+    </section>
+
+    <!-- EXPERIÊNCIA -->
+    <section class="experience section" id="experiencia">
+
+      <div class="container">
+
+        <div class="section-heading reveal">
+          <span class="section-label">04 / EXPERIÊNCIA</span>
+          <h2>Experiência prática.</h2>
+          <p>
+            Aprendizagem aplicada através de projetos,
+            desenvolvimento e trabalho técnico.
+          </p>
+        </div>
+
+        <div class="experience-list">
+
+          <article class="experience-card reveal">
+
+            <div class="experience-date">
+              2024 — Atualidade
+            </div>
+
+            <div class="experience-content">
+
+              <h3>Desenvolvimento de Software</h3>
+              <span class="experience-type">
+                Projetos independentes e freelance
+              </span>
+
+              <p>
+                Desenvolvimento de aplicações web e soluções
+                digitais, desde a construção de interfaces
+                até à integração com serviços e bases de dados.
+              </p>
+
+              <ul>
+                <li>Desenvolvimento frontend e backend.</li>
+                <li>Implementação de APIs REST e operações CRUD.</li>
+                <li>Integração e gestão de bases de dados.</li>
+                <li>Publicação e manutenção de projetos web.</li>
+              </ul>
+
+            </div>
+
+          </article>
+
+          <article class="experience-card reveal">
+
+            <div class="experience-date">
+              Maio — Junho 2026
+            </div>
+
+            <div class="experience-content">
+
+              <h3>Suporte Informático</h3>
+              <span class="experience-type">
+                Estágio prático — Complexo Escolar Betânia
+              </span>
+
+              <p>
+                Participação em atividades de suporte técnico
+                e assistência informática no ambiente escolar.
+              </p>
+
+              <ul>
+                <li>Diagnóstico e resolução de problemas técnicos.</li>
+                <li>Instalação e configuração de equipamentos.</li>
+                <li>Assistência aos utilizadores.</li>
+                <li>Apoio em tarefas relacionadas com redes locais.</li>
+              </ul>
+
+            </div>
+
+          </article>
+
+        </div>
+
+      </div>
+
+    </section>
+
+    <
