@@ -1,185 +1,99 @@
 
+// ========================================
+// 1. CONFIGURAÇÃO INICIAL
+// ========================================
+
+document.documentElement.classList.add('js');
+
 const root = document.documentElement;
 
 const themeToggle = document.getElementById('theme-toggle');
 const menuToggle = document.querySelector('.menu-toggle');
-const navMenu = document.querySelector('.nav-menu');
-const progress = document.querySelector('.scroll-progress');
-const feedbackForm = document.getElementById('feedback-form');
-const yearElement = document.getElementById('year');
+const navMenu = document.getElementById('nav-menu');
 
-// Tema claro / escuro
-const savedTheme = localStorage.getItem('pedro-theme');
+const navLinks = document.querySelectorAll('.nav-link');
 
-if (savedTheme === 'light') {
-  root.dataset.theme = 'light';
-}
+// ========================================
+// 2. TEMA CLARO E ESCURO
+// ========================================
+
+const savedTheme = localStorage.getItem('portfolio-theme');
+
+root.setAttribute(
+    'data-theme',
+    savedTheme === 'light' ? 'light' : 'dark'
+);
 
 function updateThemeButton() {
-  const isLight = root.dataset.theme === 'light';
+    if (!themeToggle) return;
 
-  if (themeToggle) {
-    themeToggle.innerHTML = isLight ? '☾' : '☼';
+    const currentTheme = root.getAttribute('data-theme');
 
     themeToggle.setAttribute(
-      'aria-label',
-      isLight ? 'Mudar para modo escuro' : 'Mudar para modo claro'
+        'aria-label',
+        currentTheme === 'dark'
+            ? 'Ativar tema claro'
+            : 'Ativar tema escuro'
     );
 
     themeToggle.setAttribute(
-      'title',
-      isLight ? 'Mudar para modo escuro' : 'Mudar para modo claro'
+        'aria-pressed',
+        String(currentTheme === 'light')
     );
-  }
-
-  const meta = document.querySelector('meta[name="theme-color"]');
-
-  if (meta) {
-    meta.content = isLight ? '#f4f4f2' : '#050505';
-  }
 }
 
 updateThemeButton();
 
 themeToggle?.addEventListener('click', () => {
-  if (root.dataset.theme === 'light') {
-    delete root.dataset.theme;
-  } else {
-    root.dataset.theme = 'light';
-  }
+    const currentTheme = root.getAttribute('data-theme');
 
-  localStorage.setItem(
-    'pedro-theme',
-    root.dataset.theme || 'dark'
-  );
+    const newTheme = currentTheme === 'dark'
+        ? 'light'
+        : 'dark';
 
-  updateThemeButton();
+    root.setAttribute('data-theme', newTheme);
+
+    localStorage.setItem('portfolio-theme', newTheme);
+
+    updateThemeButton();
 });
 
-// Menu mobile
+// ========================================
+// 3. MENU MOBILE
+// ========================================
+
+function closeMenu() {
+    if (!menuToggle || !navMenu) return;
+
+    menuToggle.classList.remove('active');
+    navMenu.classList.remove('active');
+
+    menuToggle.setAttribute('aria-expanded', 'false');
+
+    document.body.classList.remove('menu-open');
+}
+
 menuToggle?.addEventListener('click', () => {
-  const open = menuToggle.getAttribute('aria-expanded') === 'true';
+    const isOpen =
+        menuToggle.getAttribute('aria-expanded') === 'true';
 
-  menuToggle.setAttribute('aria-expanded', String(!open));
-  navMenu?.classList.toggle('open', !open);
+    menuToggle.setAttribute(
+        'aria-expanded',
+        String(!isOpen)
+    );
+
+    menuToggle.classList.toggle('active', !isOpen);
+    navMenu?.classList.toggle('active', !isOpen);
+
+    document.body.classList.toggle('menu-open', !isOpen);
 });
 
-navMenu?.querySelectorAll('a').forEach(link => {
-  link.addEventListener('click', () => {
-    navMenu.classList.remove('open');
-    menuToggle?.setAttribute('aria-expanded', 'false');
-  });
+navLinks.forEach(link => {
+    link.addEventListener('click', closeMenu);
 });
 
-// Animações de entrada
-if ('IntersectionObserver' in window) {
-  const revealObserver = new IntersectionObserver(
-    entries => {
-      entries.forEach(entry => {
-        if (entry.isIntersecting) {
-          entry.target.classList.add('is-visible');
-          revealObserver.unobserve(entry.target);
-        }
-      });
-    },
-    {
-      threshold: 0.12,
-      rootMargin: '0px 0px -30px 0px'
+document.addEventListener('keydown', event => {
+    if (event.key === 'Escape') {
+        closeMenu();
     }
-  );
-
-  document.querySelectorAll('.reveal').forEach(element => {
-    revealObserver.observe(element);
-  });
-
-  // Navegação ativa
-  const sections = [
-    ...document.querySelectorAll('main section[id]')
-  ];
-
-  const navLinks = [
-    ...document.querySelectorAll('.nav-link')
-  ];
-
-  const sectionObserver = new IntersectionObserver(
-    entries => {
-      entries.forEach(entry => {
-        if (entry.isIntersecting) {
-          navLinks.forEach(link => {
-            link.classList.toggle(
-              'active',
-              link.getAttribute('href') === `#${entry.target.id}`
-            );
-          });
-        }
-      });
-    },
-    {
-      rootMargin: '-35% 0px -55% 0px'
-    }
-  );
-
-  sections.forEach(section => {
-    sectionObserver.observe(section);
-  });
-} else {
-  document.querySelectorAll('.reveal').forEach(element => {
-    element.classList.add('is-visible');
-  });
-}
-
-// Barra de progresso
-function updateProgress() {
-  if (!progress) return;
-
-  const max =
-    document.documentElement.scrollHeight - window.innerHeight;
-
-  const percentage = max > 0
-    ? (window.scrollY / max) * 100
-    : 0;
-
-  progress.style.width = `${percentage}%`;
-}
-
-window.addEventListener('scroll', updateProgress, {
-  passive: true
-});
-
-updateProgress();
-
-// Ano automático
-if (yearElement) {
-  yearElement.textContent = new Date().getFullYear();
-}
-
-// Formulário de feedback pelo WhatsApp
-feedbackForm?.addEventListener('submit', event => {
-  event.preventDefault();
-
-  const name =
-    document.getElementById('visitor-name')?.value.trim()
-    || 'Visitante';
-
-  const project =
-    document.getElementById('project-select')?.value;
-
-  const message =
-    document.getElementById('feedback-message')?.value.trim();
-
-  if (!project || !message) return;
-
-  const body =
-    `Olá, Pedro! Sou ${name} e visitei o teu portfólio.\n\n` +
-    `Projecto: ${project}\n` +
-    `Feedback: ${message}`;
-
-  const whatsappURL =
-    `https://wa.me/244951090896?text=${encodeURIComponent(body)}`;
-
-  window.open(
-    whatsappURL,
-    '_blank',
-    'noopener,noreferrer'
-  );
 });
